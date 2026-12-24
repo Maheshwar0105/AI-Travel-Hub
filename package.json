@@ -1,0 +1,16 @@
+{
+  "name": "ai-travel-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root scripts for AI Travel Hub (backend + frontend)",
+  "scripts": {
+    "postinstall": "npm --prefix backend install && npm --prefix travel-super-app install",
+    "install:all": "npm --prefix backend install && npm --prefix travel-super-app install",
+    "start": "node run-all.js start",
+    "dev": "node run-all.js dev",
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix travel-super-app start",
+    "build": "npm --prefix travel-super-app run build",
+    "seed": "npm --prefix backend run seed"
+  }
+}

@@ -1,0 +1,52 @@
+.header {
+    background-color: #003580;
+    color: white;
+    padding: 10px 20px;
+  }
+  
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .header-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Align items to the start */
+    position: relative;
+  }
+  
+  .header-logo h1 {
+    margin: 0;
+    font-size: 24px;
+  }
+  
+  .stays-button {
+    position: absolute;
+    top: 50px; /* Adjust this value to move the button lower */
+    left: 0; /* Align with the start of the logo */
+    transform: translateY(100%); /* Move the button below the text */
+  }
+  
+  .header-nav {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .header-button {
+    background-color: #003580; /* Same color as the header */
+    color: #0071c2; /* Blue text */
+    border: 2px solid #0071c2; /* Blue outline */
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 25px; /* Curved corners */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .header-button:hover {
+    background-color: #005bb5; /* Slightly darker blue on hover */
+  }
